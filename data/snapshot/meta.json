@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-12T11:47:55Z",
- "companies_expected": 2648,
- "companies_scored": 2648,
- "companies_ranked": 2574,
+ "generated_at": "2026-12-19T01:06:37Z",
+ "companies_expected": 2658,
+ "companies_scored": 2658,
+ "companies_ranked": 2291,
  "lists": {
   "MAINBOARD": "ok",
-  "SME": "ok",
+  "SME": "failed: HTML instead of data (previous copy kept)",
   "ETF": "ok",
   "SYMBOL_CHANGES": "ok",
-  "announcements": "ok: 290 new feed items, 6482 kept"
+  "announcements": "ok: 5 new feed items, 7664 kept"
  },
  "price_history_years": 2,
  "note": "Scores from the unchanged 27-metric engine on Yahoo Finance data; annual statements only; see docs/COMPANY_RESEARCH_MODULE.md"
